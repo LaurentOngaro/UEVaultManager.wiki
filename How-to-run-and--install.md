@@ -1,5 +1,3 @@
-## How to run/install
-
 ### Requirements
 
 - Linux, Windows (8.1+), or macOS (12.0+)
