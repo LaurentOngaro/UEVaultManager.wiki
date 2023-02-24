@@ -1,5 +1,3 @@
-# UEVaultManager
-
 ## A free and open-source Epic Games Assets Manager for Unreal Engine
 
 _An Epic Launcher Asset management alternative available on all Platforms_
