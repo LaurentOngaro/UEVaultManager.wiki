@@ -1,3 +1,8 @@
+PLEASE NOTE this WIKI content is extracted from the readme.md file of the project. 
+Some informations could be slightly outdated because the readme file is more often updated during the development process.
+
+***
+
 # UEVaultManager
 
 ## A free and open-source Epic Games Assets Manager for Unreal Engine
